@@ -1,23 +1,22 @@
 ## **Day 1: Fundamentals of Python**
-* 08:45-09:00 General Remarks
+* 08:45-09:00 [General Remarks](http://github.com/JulesKouatchou/LRC_Fall16/blob/master/General_Remarks/GeneralRemarks.pdf)
 * 09:00-09:45 Introduction to Python
 * 09:45:10:00 **Break**
 * 10:00-11:00 Conditional Statements and Loops
-* 11:00-12:00 Strings
+* 11:00-12:00 [Strings](http://github.com/JulesKouatchou/LRC_Fall16/blob/master/Strings/Strings.ipynb)
 * 12:00-13:00 **Lunch Break**
-* 13:00-14:15 Lists, Tuples and Dictionary
-* 14:15-15:15 List Comprehension
+* 13:00-14:15 [Lists, Tuples and Dictionary](http://github.com/JulesKouatchou/LRC_Fall16/blob/master/List_Tuple_Dict/ListDictionaryTuples.ipynb)
+* 14:15-15:15 [List Comprehension](http://github.com/JulesKouatchou/LRC_Fall16/blob/master/List_Comprehension/ListComprehensions.ipynb)
 * 15:15-15:30 **Break**
-* 15:30-16:30 Functions
-* 16:30-17:15 Modules
+* 15:30-16:30 [Functions](http://github.com/JulesKouatchou/LRC_Fall16/blob/master/Function_Module/Functions_and_Modules.ipynb)
+* 16:30-17:15 [Modules](http://github.com/JulesKouatchou/LRC_Fall16/blob/master/Function_Module/Functions_and_Modules.ipynb)
 
 ## **Day 2: Data Manipulations**
 * 08:45-10:00 File I/O
 * 10:00-10:15 **Break**
 * 10:15-11:00 Exception Handling
-* 11:00-12:00 The xlrd Module
+* 11:00-12:00 [The xldd Module](http://github.com/JulesKouatchou/LRC_Fall16/blob/master/xlrd/xlrd_module.ipynb)
 * 12:00-13:00 **Lunch Break**
 * 13:00-14:30 Numpy
 * 14:30-14:45 **Break**
 * 14:45-16:00 Matplotlib
-
