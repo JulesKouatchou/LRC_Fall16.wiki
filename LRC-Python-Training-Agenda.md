@@ -17,6 +17,6 @@
 * 10:15-11:00 Exception Handling
 * 11:00-12:00 [The xlrd Module](http://github.com/JulesKouatchou/LRC_Fall16/blob/master/xlrd/xlrd_module.ipynb)
 * 12:00-13:00 **Lunch Break**
-* 13:00-14:30 Numpy
+* 13:00-14:30 [Introduction to Numpy](http://github.com/JulesKouatchou/LRC_Fall16/blob/master/Numpy/IntroNumPy.ipynb)
 * 14:30-14:45 **Break**
-* 14:45-16:00 Matplotlib
+* 14:45-16:00 [Introduction to Matplotlib[(http://github.com/JulesKouatchou/LRC_Fall16/blob/master/Matplotlib/IntroMatplotlib.ipynb)
