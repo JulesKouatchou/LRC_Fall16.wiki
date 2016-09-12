@@ -1,5 +1,5 @@
 ## **Day 1: Fundamentals of Python**
-* 08:45-09:00 [General Remarks - Brent](http://github.com/JulesKouatchou/LRC_Fall16/blob/master/General_Remarks/GeneralRemarks.pdf)
+* 08:45-09:00 [General Remarks](http://github.com/JulesKouatchou/LRC_Fall16/blob/master/General_Remarks/GeneralRemarks.pdf) - Brent
 * 09:00-09:45 Introduction to Python - Brent
 * 09:45:10:00 **Break**
 * 10:00-11:00 Conditional Statements and Loops - Brent
