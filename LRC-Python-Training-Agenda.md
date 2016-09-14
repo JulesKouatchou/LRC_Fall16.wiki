@@ -1,8 +1,8 @@
 ## **Day 1: Fundamentals of Python**
-* 08:45-09:00 Brent - [General Remarks](http://github.com/JulesKouatchou/LRC_Fall16/blob/master/General_Remarks/GeneralRemarks.pdf)
-* 09:00-09:45 Brent - Introduction to Python
+* 08:45-09:00 [General Remarks](http://github.com/JulesKouatchou/LRC_Fall16/blob/master/01_General_Remarks/GeneralRemarks.pdf) (Brent)
+* 09:00-09:45 [Introduction to Python]() (Brent)
 * 09:45:10:00 **Break**
-* 10:00-11:00 Brent - Conditional Statements and Loops
+* 10:00-11:00 [Conditional Statements and Loops]() (Jules)
 * 11:00-12:00 Jules - [Strings](http://github.com/JulesKouatchou/LRC_Fall16/blob/master/Strings/Strings.ipynb)
 * 12:00-13:00 **Lunch Break**
 * 13:00-14:15 Jules - [Lists, Tuples and Dictionary](http://github.com/JulesKouatchou/LRC_Fall16/blob/master/List_Tuple_Dict/ListDictionaryTuples.ipynb)
