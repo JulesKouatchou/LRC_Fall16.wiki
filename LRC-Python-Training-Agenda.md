@@ -5,10 +5,10 @@
 * 10:00-11:00 [Conditional Statements and Loops](http://github.com/JulesKouatchou/LRC_Fall16/blob/master/03_Conditionals_Loops/Conditionals_Loops.ipynb) (Jules)
 * 11:00-12:00 [Strings](http://github.com/JulesKouatchou/LRC_Fall16/blob/master/Strings/Strings.ipynb) (Jules)
 * 12:00-13:00 **Lunch Break**
-* 13:00-14:15 Jules - [Lists, Tuples and Dictionary](http://github.com/JulesKouatchou/LRC_Fall16/blob/master/05_List_Tuple_Dict/ListDictionaryTuples.ipynb) (Jules)
-* 14:15-15:15 Jules - [List Comprehension](http://github.com/JulesKouatchou/LRC_Fall16/blob/master/06_List_Comprehension/ListComprehensions.ipynb) (Jules)
+* 13:00-14:15 [Lists, Tuples and Dictionary](http://github.com/JulesKouatchou/LRC_Fall16/blob/master/05_List_Tuple_Dict/ListDictionaryTuples.ipynb) (Jules)
+* 14:15-15:15 [List Comprehension](http://github.com/JulesKouatchou/LRC_Fall16/blob/master/06_List_Comprehension/ListComprehensions.ipynb) (Jules)
 * 15:15-15:30 **Break**
-* 15:30-16:30 Brent - [Functions](http://github.com/JulesKouatchou/LRC_Fall16/blob/master/Function_Module/Functions_and_Modules.ipynb)
+* 15:30-16:30 [Functions](http://github.com/JulesKouatchou/LRC_Fall16/blob/master/07_Functions/Functions.ipynb) (Brent)
 * 16:30-17:15 Brent - [Modules](http://github.com/JulesKouatchou/LRC_Fall16/blob/master/Function_Module/Functions_and_Modules.ipynb)
 
 ## **Day 2: Data Manipulations**
