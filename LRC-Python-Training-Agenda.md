@@ -9,7 +9,7 @@
 * 14:15-15:15 [List Comprehension](http://github.com/JulesKouatchou/LRC_Fall16/blob/master/06_List_Comprehension/ListComprehensions.ipynb) (Jules)
 * 15:15-15:30 **Break**
 * 15:30-16:30 [Functions](http://github.com/JulesKouatchou/LRC_Fall16/blob/master/07_Functions/Functions.ipynb) (Brent)
-* 16:30-17:15 Brent - [Modules](http://github.com/JulesKouatchou/LRC_Fall16/blob/master/Function_Module/Functions_and_Modules.ipynb)
+* 16:30-17:15 [Modules](http://github.com/JulesKouatchou/LRC_Fall16/blob/master/08_Modules/Modules.ipynb) (Brent)
 
 ## **Day 2: Data Manipulations**
 * 08:45-10:00 Carlos - File I/O
