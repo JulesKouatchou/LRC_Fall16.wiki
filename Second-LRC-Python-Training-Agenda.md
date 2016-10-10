@@ -3,7 +3,7 @@
 * 09:00-09:45 [Introduction to Python](http://github.com/JulesKouatchou/LRC_Fall16/blob/master/02_Intro_Python/Intro_Python.ipynb) (Brent)
 * 09:45:10:00 **Break**
 * 10:00-11:00 [Conditional Statements and Loops](http://github.com/JulesKouatchou/LRC_Fall16/blob/master/03_Conditionals_Loops/Conditionals_Loops.ipynb) (Brent)
-* 11:00-12:00 Strings, Lists, Tuples and Dictionary (Jules)
+* 11:00-12:00 [Strings, Lists, Tuples and Dictionary] (http://github.com/JulesKouatchou/LRC_Fall16/blob/master/05_List_Tuple_Dict/StringListDictionaryTuples.ipynb) (Jules)
 * 12:00-13:00 **Lunch Break**
 * 13:00-14:00 [List Comprehension](http://github.com/JulesKouatchou/LRC_Fall16/blob/master/06_List_Comprehension/ListComprehensions.ipynb) (Jules)
 * 14:00-15:00 [Functions](http://github.com/JulesKouatchou/LRC_Fall16/blob/master/07_Functions/Functions.ipynb) (Brent)
