@@ -22,5 +22,6 @@
 * 14:45-16:00 Introduction to Pandas (Carlos)
 
 ## Extra Lectures
+* [Strings] (http://github.com/JulesKouatchou/LRC_Fall16/blob/master/04_Strings/Strings.ipynb)
 * [The xlrd Module](http://github.com/JulesKouatchou/LRC_Fall16/blob/master/11_xlrd/xlrd_module.ipynb)
 * [F2Py](http://github.com/JulesKouatchou/LRC_Fall16/blob/master/15_F2Py/PBC2016_F2Py.pdf)
