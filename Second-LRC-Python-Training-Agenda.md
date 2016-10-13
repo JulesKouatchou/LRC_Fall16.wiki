@@ -19,7 +19,7 @@
 * 12:00-13:00 **Lunch Break**
 * 13:00-14:30 [Introduction to Matplotlib](http://github.com/JulesKouatchou/LRC_Fall16/blob/master/13_Matplotlib/IntroMatplotlib.ipynb) (Jules)
 * 14:30-14:45 **Break**
-* 14:45-16:00 Introduction to Pandas (Carlos)
+* 14:45-16:00 [Introduction to Pandas](http://github.com/JulesKouatchou/LRC_Fall16/blob/master/16_Pandas/Intro_Pandas.ipynb) (Carlos)
 
 ## Extra Lectures
 * [Strings] (http://github.com/JulesKouatchou/LRC_Fall16/blob/master/04_Strings/Strings.ipynb)
